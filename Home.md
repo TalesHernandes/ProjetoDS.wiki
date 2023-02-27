@@ -1,3 +1,7 @@
+# Vacinação domiciliar - Grupo FLTV
+
+## Felipe Lessa Trolli - Leonardo Fagundes - Pedro Vinicius Mastrandea - Tales Hernandes - Vitor Sampaio
+
 1. Percebemos que o índice ideal de vacinação contra doenças como sarampo e poliomielite é por volta de 90% ao ano. No entanto, o que está ocorrendo é que esse índice está drasticamente menor, chegando à 50,4% em 2016.
 
 2. Com isso, temos que voltar a vacinação até a melhora deste índice, pois uma das maiores preocupações é a volta dessas doenças, as quais já foram erradicadas.
