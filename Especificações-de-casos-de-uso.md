@@ -1,4 +1,4 @@
-# Especificando casos de uso
+# Especificando casos de uso:
 
 ## Caso 1:
 
