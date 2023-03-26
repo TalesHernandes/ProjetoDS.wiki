@@ -4,7 +4,7 @@
 
 ## Caso 1:
 
-![C01_1](https://user-images.githubusercontent.com/119443598/226202437-66f8fdf4-83dd-476a-a2f5-3c9725569f4e.png)
+![Screenshot_200](https://user-images.githubusercontent.com/119443598/227785767-60ee9ad0-6ed4-4dc7-8f56-76820fa40e5b.png)
 
 ![C01_2](https://user-images.githubusercontent.com/119443598/226202476-42207d4d-05c2-46b0-9144-4e8c7a9e5ae6.png)
 
@@ -14,13 +14,13 @@
 
 ## Caso 2:
 
-![C02_1](https://user-images.githubusercontent.com/119443598/226202889-4bbd2828-8332-40c5-85e4-c6e829ab3c62.png)
+![Screenshot_201](https://user-images.githubusercontent.com/119443598/227785796-8a20779d-27a1-4e35-9b4c-835725b0ffca.png)
 
 ![C02_2](https://user-images.githubusercontent.com/119443598/226202903-789d3d2d-252b-41a5-a8a9-56783c260884.png)
 
 ## Caso 3:
 
-![V01_1](https://user-images.githubusercontent.com/119443598/226202926-9e890e59-74d4-4df1-9890-b5a4e3bcf2b6.png)
+![Screenshot_202](https://user-images.githubusercontent.com/119443598/227785818-d4d4cca4-e020-4985-85c1-266ef8078029.png)
 
 ![V01_2](https://user-images.githubusercontent.com/119443598/226202931-79e40634-631d-4a50-9207-6223c0d05c28.png)
 
@@ -32,7 +32,7 @@
 
 ## Caso 4:
 
-![V02_1](https://user-images.githubusercontent.com/119443598/226203046-93655aa5-8a41-4c63-aad4-ebeb0db96a65.png)
+![Screenshot_203](https://user-images.githubusercontent.com/119443598/227785850-e6261f93-14f4-44b8-9e92-1fb1347da62a.png)
 
 ![V02_2](https://user-images.githubusercontent.com/119443598/226203042-b7c411ce-c76c-4a73-a091-85141dcab07c.png)
 
