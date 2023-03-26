@@ -1,5 +1,5 @@
 # Diagramas de Caso de Uso
 
-![image](https://user-images.githubusercontent.com/119443598/226204536-14af241e-4b0c-4f67-80d7-586ea564fb5e.png)
+![image](https://user-images.githubusercontent.com/119443598/227784882-1efad420-b2a6-4ea8-b540-dd175ed5a0d7.png)
 
-![image](https://user-images.githubusercontent.com/119443598/226204564-bf92bbdc-420d-41ad-81ae-93dec004ac77.png)
+![image](https://user-images.githubusercontent.com/119443598/227785138-550c2250-4005-41f4-b5c6-721a17cfcd46.png)
